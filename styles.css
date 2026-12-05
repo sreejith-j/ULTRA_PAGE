@@ -402,10 +402,64 @@ p {
     align-items: center;
     justify-content: space-between;
     text-align: left;
-    padding: 8rem 2rem 4rem;
+    padding: 5.5rem 2rem 4rem;
     max-width: 1200px;
     margin: 0 auto;
     gap: 4rem;
+}
+
+/* Subtle Beta Feature Top Strip */
+.beta-feature-strip {
+    max-width: 1200px;
+    margin: 1.25rem auto 0;
+    padding: 0 2rem;
+    display: flex;
+    justify-content: center;
+}
+
+.beta-feature-strip-inner {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    flex-wrap: wrap;
+    gap: 0.65rem;
+    padding: 0.45rem 1.1rem;
+    border-radius: var(--border-radius-pill);
+    background: rgba(124, 58, 237, 0.07);
+    border: 1px solid rgba(124, 58, 237, 0.22);
+    backdrop-filter: blur(12px);
+    -webkit-backdrop-filter: blur(12px);
+    font-size: 0.85rem;
+    color: var(--text-secondary);
+    text-align: center;
+}
+
+.beta-strip-pill {
+    font-size: 0.7rem;
+    font-weight: 700;
+    text-transform: uppercase;
+    letter-spacing: 0.06em;
+    padding: 0.14rem 0.55rem;
+    border-radius: var(--border-radius-pill);
+    background: rgba(124, 58, 237, 0.2);
+    border: 1px solid rgba(124, 58, 237, 0.35);
+    color: #c4b5fd;
+}
+
+.beta-strip-text strong {
+    color: var(--text-primary);
+    font-weight: 600;
+}
+
+.beta-strip-link {
+    color: #c4b5fd;
+    font-weight: 600;
+    white-space: nowrap;
+    transition: var(--transition-smooth);
+}
+
+.beta-strip-link:hover {
+    color: #ffffff;
 }
 
 .hero-content {
@@ -1121,7 +1175,7 @@ footer {
     }
 
     .hero {
-        padding-top: 8rem;
+        padding-top: 3.5rem;
         flex-direction: column;
         text-align: center;
         gap: 2rem;
@@ -3612,6 +3666,17 @@ footer {
 }
 
 @media (max-width: 768px) {
+    .beta-feature-strip {
+        padding: 0 1rem;
+        margin-top: 1rem;
+    }
+
+    .beta-feature-strip-inner {
+        border-radius: var(--border-radius-md);
+        padding: 0.55rem 0.9rem;
+        font-size: 0.8rem;
+    }
+
     .top-announcement-inner {
         padding: 0.38rem 1rem;
         font-size: 0.78rem;
