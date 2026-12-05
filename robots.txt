@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://sreejith-j.github.io/ULTRA_PAGE/sitemap.xml
