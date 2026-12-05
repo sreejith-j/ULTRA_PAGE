@@ -31,7 +31,7 @@
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
     <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;600;800&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
-    <link rel="stylesheet" href="styles.css?v=12">
+    <link rel="stylesheet" href="styles.css?v=13">
 
     <!-- Google tag (gtag.js) -->
     <script async src="https://www.googletagmanager.com/gtag/js?id=G-RZFKHHV78Z"></script>
@@ -62,8 +62,8 @@
       },
       "aggregateRating": {
         "@type": "AggregateRating",
-        "ratingValue": "4.9",
-        "ratingCount": "61"
+        "ratingValue": "4.5",
+        "ratingCount": "72"
       },
       "offers": {
         "@type": "Offer",
@@ -188,6 +188,7 @@
                 <a href="#featured">Featured</a>
                 <a href="#reviews">Reviews</a>
                 <a href="#contact">Contact</a>
+                <a href="help.html">Help</a>
                 <a href="https://buymeacoffee.com/sreejithj" target="_blank" rel="noopener noreferrer" class="btn-nav-coffee" aria-label="Support ULTRA on Buy Me a Coffee" title="Buy me a coffee">
                     <svg viewBox="0 0 24 24" width="14" height="14" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
                         <path d="M18 8h1a4 4 0 0 1 0 8h-1"></path>
@@ -201,6 +202,7 @@
                 <a href="#download" class="btn-primary-small">Download</a>
             </div>
             <div class="mobile-nav-group">
+                <a href="help.html" class="mobile-help-btn" aria-label="User Guide and Help Center" title="Help Center">Help</a>
                 <a href="https://buymeacoffee.com/sreejithj" target="_blank" rel="noopener noreferrer" class="mobile-coffee-btn" aria-label="Support ULTRA on Buy Me a Coffee" title="Buy me a coffee">☕</a>
                 <a href="#download" class="mobile-download">Download</a>
             </div>
@@ -225,7 +227,7 @@
                 <span>Activity</span>
                 <span>Battery</span>
                 <span>Routines</span>
-                <span class="hero-proof-voice">&#127897; Voice (Beta)</span>
+                <span class="hero-proof-voice">&#127897; Voice</span>
             </div>
         </div>
         <div class="hero-image fade-in-up" style="transition-delay: 0.2s;">
@@ -328,12 +330,12 @@
     </section>
 
     <!-- ==========================================================================
-         Flagship Feature: 1-Tap Voice Quick Capture (Beta)
+         Flagship Feature: 1-Tap Voice Quick Capture
          ========================================================================== -->
     <section id="voice-capture" class="voice-section section">
         <div class="section-header fade-in-up">
             <div class="badge voice-pill-badge">
-                <span class="pulse-dot"></span> New Flagship Beta &bull; 1-Tap Voice Quick Capture
+                <span class="pulse-dot"></span> New Flagship Feature &bull; 1-Tap Voice Quick Capture
             </div>
             <h2>Speak your alarms into existence. <span class="text-gradient">Zero typing. 3 seconds.</span></h2>
             <p>Tap the mic or long-press the home screen icon. Speak naturally in plain language — ULTRA's on-device NLU engine extracts schedules, locations, car Bluetooth, and habits, then auto-saves hands-free with 100% on-device privacy.</p>
@@ -1140,7 +1142,7 @@
     <section id="reviews" class="reviews section">
         <div class="section-header fade-in-up">
             <h2>What our users are saying</h2>
-            <p>Real reviews from the Google Play Store. Rated 4.9/5 stars.</p>
+            <p>Real reviews from the Google Play Store. Rated 4.5/5 stars across 72 ratings.</p>
         </div>
         <div class="review-grid" id="reviewsContainer">
             <!-- Reviews injected dynamically by script.js -->
@@ -1279,6 +1281,13 @@
                 </div>
             </div>
         </div>
+        <div class="faq-help-cta fade-in-up">
+            <div class="faq-help-cta-text">
+                <h3>Need detailed guides or troubleshooting?</h3>
+                <p>Search all trigger types, voice command tables, Zen Mode, and Android permission tips.</p>
+            </div>
+            <a href="help.html" class="btn-secondary">Open Help Center &rarr;</a>
+        </div>
     </section>
 
     <section id="contact" class="contact section">
@@ -1390,7 +1399,11 @@
                     <span class="contact-tag">Tips & Reviews</span>
                     <h3>Reporting an Issue?</h3>
                     <p>Sharing your Android version & device model helps us investigate faster. You can also rate ULTRA on Google Play!</p>
-                    <div class="contact-mini-actions">
+                    <div class="contact-mini-actions" style="display: flex; flex-direction: column; gap: 0.25rem;">
+                        <a href="help.html#troubleshooting" class="contact-play-btn">
+                            <span>Help Center &amp; Troubleshooting</span>
+                            <span class="arrow">&rarr;</span>
+                        </a>
                         <a href="https://play.google.com/store/apps/details?id=com.ultra.reminders&hl=en_IN" target="_blank" rel="noopener noreferrer" class="contact-play-btn">
                             <span>Google Play Store</span>
                             <span class="arrow">&rarr;</span>
@@ -1434,6 +1447,7 @@
                 <p>&copy; 2026 ULTRA Reminders. Crafted with privacy first.</p>
             </div>
             <div class="footer-links">
+                <a href="help.html">Help &amp; User Guide</a>
                 <a href="#contact">Contact & Support</a>
                 <a href="https://buymeacoffee.com/sreejithj" target="_blank" rel="noopener noreferrer" class="footer-coffee-link">Buy Me a Coffee ☕</a>
                 <a href="https://www.linkedin.com/in/sreejithj/" target="_blank" rel="noopener noreferrer">LinkedIn</a>
@@ -1444,6 +1458,6 @@
     </footer>
 
     <script src="https://cdnjs.cloudflare.com/ajax/libs/vanilla-tilt/1.8.1/vanilla-tilt.min.js" integrity="sha512-wC/cunGGDjXSl9OHsu0021+sXQ16sA1Vts2R+k0G7j6tH8D5V2zJtD5Dk9o/FqL9X0+5/A+x6fKbxQhVz8c7Tw==" crossorigin="anonymous" referrerpolicy="no-referrer"></script>
-    <script src="script.js?v=12"></script>
+    <script src="script.js?v=13"></script>
 </body>
 </html>

@@ -194,22 +194,24 @@ document.addEventListener('DOMContentLoaded', () => {
     const reviewsContainer = document.getElementById('reviewsContainer');
     if (reviewsContainer) {
         const allReviews = [
-            { name: "Wayne Miller", text: "Edit, this thing just keeps getting better and better. Definitely an app worth paying a couple dollars for. The AI input is just spectacular. Just awesome. Easy way to remind me of things based on time, location, etc" },
-            { name: "乃ㄥ丨几ᗪ乃卂ㄒ", text: "awesome app. I've been searching for one like this for a long time." },
-            { name: "Wahid Hussain", text: "Currently, when the checkmark is clicked, the task is marked as completed immediately. Could you add a confirmation dialog before completing the task or an Undo option after completion would also be helpful. Thanks." },
-            { name: "Ankit Sharma", text: "The only thing I don't like is the occasional Toast notification for Geofence other than that it works like a charm. I downloaded this for location reminders, I added some and then forgot about them and then months later I was pleasantly surprised to see it pop up right before I arrived at the specified location." },
-            { name: "Yashaswini M S", text: "Simple, innovative and incredibly useful for everyday life." },
-            { name: "Preethi Sachin", text: "simple and uswful for daily reminders and tasks" },
-            { name: "vikas raj", text: "I really love this app, really so good, which keeps me remind everything" },
-            { name: "Adith GM", text: "Hi Sreejith, Great Work. Love your App." },
-            { name: "Sashi V", text: "Multi functional app for various activity based tasks and device based alarms especially on battery related." },
-            { name: "sudheer singampalli", text: "wonderfully useful!!" },
-            { name: "Syam Vijaya Krishnan", text: "Awesome!" },
-            { name: "XBEAST", text: "Amazing App" },
-            { name: "Prasanna Hegde", text: "very good" },
-            { name: "Rohit Pokala", text: "Nice app" },
-            { name: "Manoj Kumar Nayak", text: "super app" },
-            { name: "Kwabena Amankwah", text: "I find this reminder app very useful. It would be great to have an early reminder feature added in future updates." }
+            { name: "Hemant Suthar", stars: 5, text: "Getring time to time reminder and lot of thing available. Everything perfect" },
+            { name: "Alen Stanley", stars: 5, text: "This app simplifies a lot of daily task good app recommended for everyday use" },
+            { name: "Wayne Miller", stars: 5, text: "Edit, this thing just keeps getting better and better. Definitely an app worth paying a couple dollars for. The AI input is just spectacular. Just awesome. Easy way to remind me of things based on time, location, etc" },
+            { name: "乃ㄥ丨几ᗪ乃卂ㄒ", stars: 5, text: "awesome app. I've been searching for one like this for a long time." },
+            { name: "Wahid Hussain", stars: 4, text: "Currently, when the checkmark is clicked, the task is marked as completed immediately. Could you add a confirmation dialog before completing the task or an Undo option after completion would also be helpful. Thanks." },
+            { name: "Ankit Sharma", stars: 5, text: "The only thing I don't like is the occasional Toast notification for Geofence other than that it works like a charm. I downloaded this for location reminders, I added some and then forgot about them and then months later I was pleasantly surprised to see it pop up right before I arrived at the specified location." },
+            { name: "Yashaswini M S", stars: 5, text: "Simple, innovative and incredibly useful for everyday life." },
+            { name: "Preethi Sachin", stars: 5, text: "simple and uswful for daily reminders and tasks" },
+            { name: "vikas raj", stars: 5, text: "I really love this app, really so good, which keeps me remind everything" },
+            { name: "Adith GM", stars: 5, text: "Hi Sreejith, Great Work. Love your App." },
+            { name: "Sashi V", stars: 5, text: "Multi functional app for various activity based tasks and device based alarms especially on battery related." },
+            { name: "sudheer singampalli", stars: 5, text: "wonderfully useful!!" },
+            { name: "Syam Vijaya Krishnan", stars: 5, text: "Awesome!" },
+            { name: "XBEAST", stars: 5, text: "Amazing App" },
+            { name: "Prasanna Hegde", stars: 5, text: "very good" },
+            { name: "Rohit Pokala", stars: 5, text: "Nice app" },
+            { name: "Manoj Kumar Nayak", stars: 5, text: "super app" },
+            { name: "Kwabena Amankwah", stars: 3, text: "I find this reminder app very useful. It would be great to have an early reminder feature added in future updates." }
         ];
 
         // Shuffle array using Fisher-Yates
@@ -229,8 +231,11 @@ document.addEventListener('DOMContentLoaded', () => {
             article.className = 'review-card fade-in-up';
             if (delay > 0) article.style.transitionDelay = `${delay}s`;
 
+            const starCount = review.stars || 5;
+            const starsText = '★'.repeat(starCount) + '☆'.repeat(5 - starCount);
+
             article.innerHTML = `
-                <div class="stars">★★★★★</div>
+                <div class="stars" aria-label="${starCount} out of 5 stars">${starsText}</div>
                 <p>"${review.text}"</p>
                 <span class="reviewer-name">- ${review.name}</span>
             `;

@@ -11,7 +11,7 @@ Official website for **ULTRA**, a private, offline-first Android alarm and remin
 
 ## App Highlights
 
-- **1-Tap Voice Quick Capture (Beta):** Speak naturally in English via the top app bar mic or home screen App Shortcut with a 3-second hands-free auto-save countdown.
+- **1-Tap Voice Quick Capture:** Speak naturally in English via the top app bar mic or home screen App Shortcut with a 3-second hands-free auto-save countdown.
 - **Smart Context Triggers:** Set alarms by time/schedules, GPS location geofences (arrive/leave), Wi-Fi networks, Bluetooth devices, physical activity (walking/driving), battery/charger events, fast timers, and chained routines.
 - **Smart Input:** Plain-language parsing for dates, repeats, priorities, bills, and IRCTC ticket messages.
 - **8 Native Languages:** Full app, alarm, notification, and widget localization in English, Spanish, German, French, Portuguese, Italian, Japanese, and Hindi.
