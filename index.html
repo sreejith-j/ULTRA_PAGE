@@ -4,9 +4,13 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <meta name="description" content="ULTRA is a private Android alarm and reminder app with 1-Tap Voice Quick Capture, time, location, activity, device, countdown, and routine-based triggers.">
+    <meta name="keywords" content="ULTRA reminders, Android alarm app, location reminders, geofencing alarms, Wi-Fi triggers, Bluetooth triggers, voice quick capture, offline reminder app, privacy-first Android app, IRCTC ticket alarm">
     <meta name="robots" content="index, follow">
+    <meta name="theme-color" content="#050505">
     <meta name="google-site-verification" content="QmYmp5i0ntGafHjDD5BTcULj5lNT8bGalmCF1kYFxJ4">
     <title>ULTRA | Private Android Alarms for Real-Life Triggers & Voice Quick Capture</title>
+    <link rel="icon" type="image/png" sizes="240x240" href="favicon.png">
+    <link rel="apple-touch-icon" href="favicon.png">
     <link rel="canonical" href="https://sreejith-j.github.io/ULTRA_PAGE/">
 
     <!-- Open Graph / Social Sharing -->
@@ -44,11 +48,18 @@
       "@context": "https://schema.org",
       "@type": "SoftwareApplication",
       "name": "ULTRA",
+      "description": "Private, offline-first Android alarm and reminder app with 1-Tap Voice Quick Capture, time, location geofencing, Wi-Fi, Bluetooth, activity, battery, countdown, and chained routine triggers.",
       "url": "https://sreejith-j.github.io/ULTRA_PAGE/",
       "image": "https://sreejith-j.github.io/ULTRA_PAGE/mockup.png",
       "downloadUrl": "https://play.google.com/store/apps/details?id=com.ultra.reminders",
       "operatingSystem": "ANDROID",
       "applicationCategory": "ProductivityApplication",
+      "inLanguage": ["en", "es", "de", "fr", "pt", "it", "ja", "hi"],
+      "author": {
+        "@type": "Person",
+        "name": "Sreejith J",
+        "url": "https://www.linkedin.com/in/sreejithj/"
+      },
       "aggregateRating": {
         "@type": "AggregateRating",
         "ratingValue": "4.9",
@@ -59,6 +70,94 @@
         "price": "0",
         "priceCurrency": "USD"
       }
+    }
+    </script>
+    <script type="application/ld+json">
+    {
+      "@context": "https://schema.org",
+      "@type": "FAQPage",
+      "mainEntity": [
+        {
+          "@type": "Question",
+          "name": "Does background monitoring drain my battery?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "ULTRA uses Android-native APIs such as geofencing, WorkManager, foreground services, and activity recognition so it can monitor only what is needed for active reminders."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Is my reminder or location data uploaded?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "No. App data is stored locally on your phone. ULTRA does not require an account or cloud sync for your reminders, locations, templates, or activity-based alarms."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "What can Smart Input understand?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Smart Input can parse common phrases for time, dates, repeat patterns, locations, activity duration, device and battery triggers, priorities, bill reminders, and IRCTC ticket messages."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Does ULTRA work without internet?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Core reminder creation, local storage, alarms, templates, countdowns, and on-device parsing work locally. Android permission and Play Services behavior still depends on the device environment."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Can I make important alarms harder to dismiss?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Yes. ULTRA supports challenge dismissal for time-based reminders, including math challenges and shake-to-dismiss options."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Can I back up my reminders?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Yes. ULTRA includes export and import support so you can keep a local backup and restore your reminder configuration when needed."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "How do I use ULTRA in my native language?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Simply download or update ULTRA from the Google Play Store. ULTRA automatically detects and adapts to your Android phone's system language, with full native support for English, Spanish, German, French, Portuguese, Italian, Japanese, and Hindi. You can also switch languages manually anytime directly in the app settings."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "How does 1-Tap Voice Quick Capture work, and is my voice recorded?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "No audio recordings or voice files are ever stored or sent to remote servers. ULTRA uses Android's native system speech recognizer and our 100% on-device Natural Language Understanding engine. You can tap the microphone in the top app bar or long-press the ULTRA icon on your home screen via App Shortcuts. ULTRA instantly extracts dates, locations, Bluetooth triggers, and recurring routines, showing a 3-second auto-save countdown preview that sets your alarm completely hands-free."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "How do Wi-Fi and Bluetooth triggers work?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Wi-Fi and Bluetooth triggers allow you to fire alarms when connecting to or disconnecting from specific Wi-Fi networks (such as your Home, Office, or Gym) or Bluetooth accessories (such as your Car Audio, headphones, or wearables). Because these rely on device hardware events rather than continuous GPS polling, they offer an instant, ultra-low power alternative to location geofences with zero battery drain."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "What if my language isn't supported yet?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "We are actively expanding language support! If you'd like ULTRA in your native language, reach out via our contact section or email ultraappsupport@gmail.com with your preferred language."
+          }
+        }
+      ]
     }
     </script>
 </head>
